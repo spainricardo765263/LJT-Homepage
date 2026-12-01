@@ -1,0 +1,12 @@
+---
+title: "On the Universal Truthfulness Hyperplane Inside LLMs"
+collection: publications
+category: conferences
+permalink: /publication/2024-01-01-universal-truthfulness-hyperplane
+excerpt: 'First-author paper published at EMNLP 2024.'
+date: 2024-01-01
+venue: 'EMNLP 2024'
+citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, and Junxian He. (2024). "On the Universal Truthfulness Hyperplane Inside LLMs." <i>EMNLP 2024</i>.'
+---
+
+This paper was published at EMNLP 2024, with Junteng Liu as the first author. The code is available in the GitHub repository "Universal_Truthfulness_Hyperplane".
